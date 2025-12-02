@@ -1,0 +1,37 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Virtual Environment ---
+venv/
+env/
+ENV/
+.venv/
+
+# --- Databases (Optional: Keep or Ignore) ---
+# If you want to push transactions.db to show demo data, REMOVE the line below.
+transactions.db
+
+# --- Model Files ---
+*.joblib
+*.pkl
+
+# --- Streamlit cache ---
+.streamlit/
+*/__pycache__/
+
+# --- VSCode files ---
+.vscode/
+
+# --- Log files ---
+*.log
+
+# --- OS junk ---
+Thumbs.db
+.DS_Store
+
+# --- Backups ---
+*.bak
+*.tmp
